@@ -1,0 +1,10 @@
+chainlit>=2.0
+langchain-core
+langchain-community
+langchain-neo4j
+langchain-ollama
+neo4j
+pypdf
+fonttools
+python-dotenv
+qrcode[pil]

@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated files
+.chainlit/
+.files/
+chatbot_access.png
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
