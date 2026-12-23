@@ -91,11 +91,3 @@ ngrok. Don't use it for real personal cases.
 - Guidance on free movement of EU citizens and their families
 - 1951 Refugee Convention and 1967 Protocol
 
-## Known limitations
-
-- Direct article lookup always returns the Dublin III article for numbers 1–49,
-  even if the question names another law, such as the Charter.
-- Free movement guidance and the Refugee Convention are loaded into the database
-  but not yet used when answering general questions.
-- Answers do not always name their source.
-- Answer quality has not been formally evaluated and will vary by language.
