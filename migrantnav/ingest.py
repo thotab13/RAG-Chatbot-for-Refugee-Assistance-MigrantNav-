@@ -13,17 +13,15 @@ from langchain_core.documents import Document
 # -----------------------------
 # CONFIGURATION
 # -----------------------------
-os.environ["NEO4J_URI"] = "bolt://localhost:7687"
-os.environ["NEO4J_USERNAME"] = "neo4j"
-os.environ["NEO4J_PASSWORD"] = "capstone2026"
+from migrantnav.config import DATA_DIR
 
 # Paths
-PDF_DUBLIN = "./data/DUBLIN REGULATIONS.pdf"
-PDF_CHARTER = "./data/CHARTER_OF_FUNDAMENTAL_RIGHTS.pdf"
-PDF_DE_PROC = "./data/DE_ASYLUM_PROCEDURE_STAGES.pdf"
-PDF_SUBSIDIARY = "./data/Subsidiary Protection - Third-country nations.pdf"
-PDF_FREE_MOVE = "./data/Guidance on the right of free movement of EU citizens and their families.pdf"
-PDF_REFUGEE_CONV = "./data/1951-Refugee Convention-1967-protocol (UNHCR Mandate).pdf"
+PDF_DUBLIN = str(DATA_DIR / "DUBLIN REGULATIONS.pdf")
+PDF_CHARTER = str(DATA_DIR / "CHARTER_OF_FUNDAMENTAL_RIGHTS.pdf")
+PDF_DE_PROC = str(DATA_DIR / "DE_ASYLUM_PROCEDURE_STAGES.pdf")
+PDF_SUBSIDIARY = str(DATA_DIR / "Subsidiary Protection - Third-country nations.pdf")
+PDF_FREE_MOVE = str(DATA_DIR / "Guidance on the right of free movement of EU citizens and their families.pdf")
+PDF_REFUGEE_CONV = str(DATA_DIR / "1951-Refugee Convention-1967-protocol (UNHCR Mandate).pdf")
 
 # Dates
 VALID_FROM_SUBSIDIARY = date(2024, 5, 22).isoformat()
@@ -598,7 +596,7 @@ def create_indexes():
         """)
         print(f"   - Index '{idx}' checked/created.")
     
-    print("🎯 Indexes ready! Run: python app.py")
+    print("🎯 Indexes ready! Run: chainlit run app.py")
 
 # -----------------------------
 # ENTRY POINT

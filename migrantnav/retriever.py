@@ -1,6 +1,5 @@
 #this is retriever.py
 
-import os
 import re
 
 
@@ -13,14 +12,9 @@ from langchain_ollama import OllamaEmbeddings
 # -----------------------------
 # CONFIGURATION
 # -----------------------------
-os.environ["NEO4J_URI"] = "bolt://localhost:7687"
-os.environ["NEO4J_USERNAME"] = "neo4j"
-os.environ["NEO4J_PASSWORD"] = "capstone2026"
 
 
-NEO4J_URI = os.environ["NEO4J_URI"]
-NEO4J_USER = os.environ["NEO4J_USERNAME"]
-NEO4J_PASS = os.environ["NEO4J_PASSWORD"]
+from migrantnav.config import NEO4J_URI, NEO4J_USER, NEO4J_PASS
 
 
 ARTICLE_RE = re.compile(r"article\s+(\d+)", re.IGNORECASE)

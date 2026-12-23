@@ -8,7 +8,7 @@ from langchain_core.output_parsers import StrOutputParser
 from langchain_community.chat_message_histories import ChatMessageHistory
 
 # Import your retrievers
-from retriever import (
+from migrantnav.retriever import (
     get_dublin_retriever, get_charter_retriever, get_de_procedure_retriever,
     get_subsidiary_retriever, get_free_movement_retriever, get_geneva_retriever,
     fetch_article_text, fetch_subsidiary_article_text, fetch_geneva_article_text
